@@ -1,0 +1,10 @@
+# 设备平台
+CONFIG_TARGET_qualcommbe=y
+CONFIG_TARGET_qualcommbe_ipq95xx=y
+# 仅编译小米万兆零售版 RC01 (IPQ9570)
+CONFIG_TARGET_DEVICE_qualcommbe_ipq95xx_DEVICE_xiaomi_be10000=y
+# BE10000 无线仅使用 QCN9274 (ath12k)，移除 BE7000 专用的 ath11k 固件节省闪存空间
+CONFIG_PACKAGE_ath11k-firmware-ipq9574-ddwrt=n
+# 小米万兆专属风扇温控与 LED 控制
+CONFIG_PACKAGE_luci-app-xiaomi-controller=y
+CONFIG_PACKAGE_luci-i18n-xiaomi-controller-zh-cn=y
